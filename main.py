@@ -6,10 +6,10 @@ import os
 # Ruta al directorio donde está app.py
 base_path = os.path.dirname(__file__)
 # Ruta ade la imagen
-ruta_completa = os.path.join(base_path, "images", "i2.jpg")
+ruta_completa = os.path.join(base_path, "images", "fuego-papel.jpeg")
 # Verificar la ruta completa
 
-model = ultralytics.YOLO("yolo11n.pt")
+model = ultralytics.YOLO("best.pt")
 img = cv2.imread( ruta_completa )
 results = model(img)
 
